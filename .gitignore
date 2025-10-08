@@ -1,0 +1,10 @@
+bin/ 
+obj/ 
+__pycache__/ 
+*.pyc 
+*.exe 
+*.dll 
+.vscode/ 
+.idea/ 
+*.env 
+*.zip 
